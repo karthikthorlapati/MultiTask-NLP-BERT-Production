@@ -1,0 +1,5 @@
+﻿mlruns/
+*.onnx
+*.onnx.data
+mlflow.db
+__pycache__/

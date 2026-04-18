@@ -1,0 +1,74 @@
+# --- Python Artifacts ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual Environments ---
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- MLOps & Tracking (MLflow) ---
+# We ignore local runs to keep the repo small. 
+# You usually track these on a remote server or re-run training.
+mlruns/
+mlartifacts/
+outputs/
+.mlflow/
+
+# --- Large Model Files ---
+# ONNX models and checkpoints can be 100MB+, avoid pushing them to Git.
+*.onnx
+*.bin
+*.pth
+*.ckpt
+*.h5
+*.model
+artifacts/
+
+# --- Environment & Secrets ---
+.env
+.flaskenv
+*.secret
+
+# --- Docker ---
+.docker/
+*.log
+docker-compose.override.yml
+
+# --- IDE & Editor Settings ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- Project Specific Fallbacks ---
+# If you want to keep your final submission model in the repo, 
+# you can comment out the line below by adding a '#' in front of it.
+# !src/model.onnx
